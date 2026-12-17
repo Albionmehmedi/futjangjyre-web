@@ -114,19 +114,19 @@ function Home() {
             viewport={{ once: true, amount: 0.6 }}
             className="flex justify-around flex-wrap"
           >
-            <Stat icon="/images/Icon 1.png" end={100} label="Murals" />
-            <Stat icon="/images/Icon 2.png" end={3000} label="Youth Engaged" />
+            <Stat icon="/images/Icon 1.png" end={250} label="Murals" />
+            <Stat icon="/images/Icon 2.png" end={3500} label="Youth Engaged" />
             <Stat
               icon="/images/Icon 3.png"
-              end={20}
+              end={40}
               label="Festivals & Public Events"
             />
             <Stat
               icon="/images/Icon 4.png"
-              end={50}
+              end={60}
               label="Camps & Workshops"
             />
-            <Stat icon="/images/Icon 5.png" end={200} label="Artists Engaged" />
+            <Stat icon="/images/Icon 5.png" end={300} label="Artists Engaged" />
             <Stat icon="/images/Icon 6.png" end={3} label="Cities Activated" />
           </motion.div>
         </motion.div>
