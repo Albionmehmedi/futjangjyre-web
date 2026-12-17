@@ -138,8 +138,8 @@ function Article() {
         {/* GALLERY */}
 
         {gallery.length > 0 && (
-          <div className="w-full">
-            <div className="relative aspect-[4/3] bg-neutral-900 overflow-hidden">
+          <div className="min-w-full">
+            <div className="relative aspect-[4/3] bg-neutral-900 overflow-hidden ">
               <img
                 src={gallery[activeImage].src}
                 alt={getCaption(gallery[activeImage])}
