@@ -75,7 +75,7 @@ function Articles() {
           </div>
 
           <Link
-            to={`/article/${latestArticle.slug}`}
+            to={`/articles/${latestArticle.slug}`}
             className="grid md:grid-cols-2 gap-8 lg:gap-14 group"
           >
             <div className="overflow-hidden bg-neutral-900 aspect-[4/3]">
@@ -132,7 +132,7 @@ function Articles() {
                 
                 <article key={article.id}>
                   <Link
-                    to={`/article/${article.slug}`}
+                    to={`/articles/${article.slug}`}
                     className="group block"
                   >
                     <div className="aspect-[4/3] overflow-hidden bg-neutral-900 mb-5">

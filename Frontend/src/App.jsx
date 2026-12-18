@@ -32,7 +32,7 @@ function App() {
                     <Route path="/projects/zanat" element={<Zanat />} />
 
                     <Route path="/articles" element={<Articles />} />
-                    <Route path="/article/:slug" element={<Article />} />
+                    <Route path="/articles/:slug" element={<Article />} />
                 </Routes>
 
                 <Footer />
