@@ -6,6 +6,7 @@ const articles = [
     project: "PROMAJA V",
     location: "Mitrovicë, Kosovo",
     author: "Dea Gaxha",
+    ogImage: "/images/tuneli-01.jpeg",
 
     publishedAt: "2026-12-15",
 

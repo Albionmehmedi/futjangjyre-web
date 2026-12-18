@@ -27,9 +27,9 @@ function App() {
                     <Route path="/contact" element={<Contact />} />
                     <Route path="/projects" element={<Projects />} />
 
-                    <Route path="/nomad" element={<Nomad />} />
-                    <Route path="/promaja" element={<Promaj />} />
-                    <Route path="/zanat" element={<Zanat />} />
+                    <Route path="/projects/nomad" element={<Nomad />} />
+                    <Route path="/projects/promaja" element={<Promaj />} />
+                    <Route path="/projects/zanat" element={<Zanat />} />
 
                     <Route path="/articles" element={<Articles />} />
                     <Route path="/article/:slug" element={<Article />} />
